@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: url('../bg.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: Arial, sans-serif;
+  color: #fff;
+  line-height: 1.6;
+}
+
+header {
+  background: #222;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+header nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 15px;
+  font-size: 14px;
+}
+
+header nav a:hover {
+  color: lightgreen;
+}
+
+#tagline {
+  text-align: center;
+  margin: 40px 0 20px;
+}
+
+#tagline h2 {
+  font-size: 36px;
+  color: #ddd;
+  font-weight: bold;
+}
+
+#tagline h3 {
+  font-size: 18px;
+  font-weight: normal;
+  color: #bbb;
+}
+
+#features {
+  display: flex;
+  justify-content: space-between;
+  width: 90%;
+  margin: 30px auto;
+  gap: 20px;
+}
+
+#features aside {
+  background: rgba(0,0,0,0.7);
+  padding: 20px;
+  border-radius: 6px;
+  width: 30%;
+}
+
+#features aside h3 {
+  color: lightgreen;
+  margin-bottom: 10px;
+}
+
+#call {
+  text-align: center;
+  margin: 40px auto;
+}
+
+#call blockquote {
+  font-style: italic;
+  color: #bbb;
+  margin-bottom: 10px;
+}
+
+#call cite {
+  display: block;
+  margin-bottom: 20px;
+  color: #aaa;
+}
+
+#btn-start {
+  display: inline-block;
+  background: lightgreen;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #000;
+}
+
+#btn-start:hover {
+  background: #5cd65c;
+}
+
+section.container h2 {
+  color: lightgreen;
+  margin: 20px 0 10px;
+}
+
+section.container p {
+  margin-bottom: 15px;
+  color: #ddd;
+}
+
+footer {
+  background: #111;
+  color: #aaa;
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 50px;
+  margin-top: 40px;
+}
+
+footer aside {
+  width: 23%;
+}
+
+footer h4 {
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+footer a:hover {
+  color: lightgreen;
+}
+
+#bot-logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+#bot-tagline {
+  font-size: 14px;
+  color: #ccc;
+}
